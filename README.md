@@ -23,7 +23,7 @@ jupyter-nbconvert --execute --to notebook notebooks/01_data_understanding.ipynb 
 
 ## First walkthrough
 
-The men's 2022 FIFA World Cup (competition 43, season 106) returned 64 fixtures. Only the Argentina–France final (match 3869685) and Portugal-Switzerland was loaded at event level. Its 4,407 events included 30 shots through extra time and 8 shootout attempts. Filtering by period preserves penalties taken during play.
+Run notebook 01 from the notebooks directory to inspect Portugal vs Switzerland and audit all 64 fixtures of the men's 2022 World Cup (competition 43, season 106). It writes shot origins from periods 1–4 to the ignored local file `data/wc2022_shot_origins.csv`. It also saves own goal event indices in `data/wc2022_own_goals.csv`. Run notebook 02 next to explore opening goals and shot locations on training fixtures only.
 
 - `notebooks/` contains reproducible walkthroughs.
 - `data/raw/` is reserved for local source files. The notebook reads into memory.
