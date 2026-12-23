@@ -4,7 +4,7 @@ A football analytics portfolio project built around [StatsBomb Open Data](https:
 
 ## Run locally
 
-Tested on Ubuntu with Python 3.12.3 and uv. From the repository root, create the environment once and install the pinned dependencies.
+Tested on Ubuntu with Python 3.12.3 and uv. From the repository , create the environment once and install the pinned dependencies.
 
 ```bash
 uv venv --python 3.12 .venv
@@ -13,7 +13,7 @@ uv pip install -r requirements.txt
 uv pip check
 ```
 
-For later sessions, run `source .venv/bin/activate`. In VSCodium with Jupyter support, open [the notebook](notebooks/01_data_understanding.ipynb), select `.venv/bin/python` as the kernel and run all cells. Alternatively, execute a copy from the terminal after activation.
+For later sessions, run `source .venv/bin/activate`. In Vscode with Jupyter support, open [the notebook](notebooks/01_data_understanding.ipynb), select `.venv/bin/python` as the kernel and run all cells. Alternatively, execute a copy from the terminal after activation.
 
 ```bash
 jupyter-nbconvert --execute --to notebook notebooks/01_data_understanding.ipynb --output /tmp/football-check.ipynb
@@ -23,7 +23,7 @@ jupyter-nbconvert --execute --to notebook notebooks/01_data_understanding.ipynb 
 
 ## First walkthrough
 
-The men's 2022 FIFA World Cup (competition 43, season 106) returned 64 fixtures. Only the Argentina–France final (match 3869685) was loaded at event level. Its 4,407 events included 30 shots through extra time and 8 shootout attempts. Filtering by period preserves penalties taken during play.
+The men's 2022 FIFA World Cup (competition 43, season 106) returned 64 fixtures. Only the Argentina–France final (match 3869685) and Portugal-Switzerland was loaded at event level. Its 4,407 events included 30 shots through extra time and 8 shootout attempts. Filtering by period preserves penalties taken during play.
 
 - `notebooks/` contains reproducible walkthroughs.
 - `data/raw/` is reserved for local source files. The notebook reads into memory.
